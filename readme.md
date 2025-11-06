@@ -1,4 +1,3 @@
-Here is a clean, beginner-friendly, well-structured **README.md** that explains **every function**, **every route**, **every important line**, **JSON encoding/decoding**, **slice deletion**, and **router flow**.
 
 ---
 
